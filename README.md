@@ -5,7 +5,7 @@
 ### <img src="./images/hi-gif.gif" alt="hi" width="20" height="20" /> Welcome to my page!
 
 **Roman Kovalenko**  
-**Senior Web Developer (React, TypeScript, Node.js)** · 5+ years in product development
+**Senior Fullstack Developer (TypeScript, React / Vue / Angular, Node.js)** · 5+ years in product development
 
 *Moscow, Russia*
 
@@ -15,9 +15,10 @@
 
 ## About me
 
-Senior Web Developer with 5+ years of experience building high-load B2C/B2B products in **fintech**, **e-commerce** and **enterprise**.
+Senior Fullstack Developer with 5+ years of experience building high-load B2C/B2B products in **fintech**, **e-commerce** and **enterprise**.
 
-- Strong in **React**, **TypeScript**, **Next.js**, **Node.js** and frontend architecture (microfrontends with Module Federation, Feature-Sliced Design).
+- Strong in **React**, **Vue 3 / Nuxt**, **Angular**, **Next.js**, **TypeScript** and frontend architecture (microfrontends with Module Federation / Native Federation, Feature-Sliced Design, Nx and Turborepo monorepos).
+- Fullstack by trade: **NestJS** and Fastify APIs, PostgreSQL with Prisma/Drizzle, Redis queues, WebSockets and JWT auth flows shipped behind CI gates.
 - Focus on **performance** (Web Vitals, Lighthouse, bundle size) and scalable solutions.
 - Experience with **CI/CD**, unit and e2e testing (Jest, Vitest, Puppeteer, Playwright), and improving development processes.
 - Mentorship, code review, and work in cross-functional teams (up to 60 people).
@@ -57,6 +58,40 @@ Todo app built to production standards: **React 19 + Vite** SPA on Feature-Slice
 [![CI](https://img.shields.io/github/actions/workflow/status/ramach05/Beautiful-todoApp/ci.yml?branch=main&label=CI&style=flat)](https://github.com/ramach05/Beautiful-todoApp/actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/tests-57%20Vitest%20%2B%2013%20Playwright-391468?style=flat)](https://github.com/ramach05/Beautiful-todoApp#testing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-391468?style=flat)](https://github.com/ramach05/Beautiful-todoApp/blob/main/LICENSE)
+
+<br>
+
+### [IT Service Desk](https://github.com/ramach05/service-desk)
+
+<a href="https://github.com/ramach05/service-desk"><img src="./images/project-service-desk.jpg" alt="Service desk: ticket queue with filters, and the agent dashboard with SLA metrics" width="100%" /></a>
+
+My first production-grade app on **Vue 3 + Nuxt 4**: a help-desk portal with a **NestJS 12 API** over **PostgreSQL + Prisma**. pnpm + Turborepo monorepo, Pinia session store, TanStack Vue Query, typed client generated from the OpenAPI spec.
+
+- Role-based access (requester / agent / admin) mirrored from the API guards to the UI
+- Computed SLA engine with BullMQ breach scans and socket.io realtime ticket lists
+- EN/RU i18n, server-side pagination, filtering and full-text search
+- 82 Vitest + 5 Playwright tests, CI-gated against real Postgres and Redis
+
+[![CI](https://img.shields.io/github/actions/workflow/status/ramach05/service-desk/ci.yml?branch=main&label=CI&style=flat)](https://github.com/ramach05/service-desk/actions/workflows/ci.yml)
+[![Tests](https://img.shields.io/badge/tests-82%20Vitest%20%2B%205%20Playwright-391468?style=flat)](https://github.com/ramach05/service-desk#testing)
+[![License: MIT](https://img.shields.io/badge/License-MIT-391468?style=flat)](https://github.com/ramach05/service-desk/blob/main/LICENSE)
+
+<br>
+
+### [Finance Dashboard](https://github.com/ramach05/finance-dashboard)
+
+<a href="https://github.com/ramach05/finance-dashboard"><img src="./images/project-finance.jpg" alt="Finance dashboard: overview with charts in light and dark themes, and the paginated transactions table" width="100%" /></a>
+
+My first production-grade app on **Angular**: an **Nx** monorepo with a shell and two independently deployed micro-frontends on **Native Federation**, zoneless signals-only UI, a hand-written **D3** chart library and a **NestJS + Prisma** API.
+
+- Three Angular apps: standalone components, signals + SignalStore, no NgRx observables, no Zone.js
+- Runtime module federation with a strict Angular singleton and lint-enforced library boundaries
+- Money as integer minor units from Postgres to the table row; typed OpenAPI client generated in CI
+- 100 Vitest + 8 Playwright tests; the pipeline fails on any OpenAPI contract drift
+
+[![CI](https://img.shields.io/github/actions/workflow/status/ramach05/finance-dashboard/ci.yml?branch=main&label=CI&style=flat)](https://github.com/ramach05/finance-dashboard/actions/workflows/ci.yml)
+[![Tests](https://img.shields.io/badge/tests-100%20Vitest%20%2B%208%20Playwright-391468?style=flat)](https://github.com/ramach05/finance-dashboard#testing)
+[![License: MIT](https://img.shields.io/badge/License-MIT-391468?style=flat)](https://github.com/ramach05/finance-dashboard/blob/main/LICENSE)
 
 <br>
 
@@ -100,6 +135,9 @@ Early learning projects (2021: layout, first React and Node) are archived and ke
 [![TypeScript](https://img.shields.io/badge/TypeScript-391468?style=flat&logo=typescript)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-391468?style=flat&logo=react)](https://reactjs.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-391468?style=flat&logo=next.js)](https://nextjs.org/)
+[![Vue.js](https://img.shields.io/badge/Vue.js-391468?style=flat&logo=vuedotjs)](https://vuejs.org/)
+[![Nuxt](https://img.shields.io/badge/Nuxt-391468?style=flat&logo=nuxt)](https://nuxt.com/)
+[![Angular](https://img.shields.io/badge/Angular-391468?style=flat&logo=angular)](https://angular.dev/)
 [![Node.js](https://img.shields.io/badge/Node.js-391468?style=flat&logo=node.js)](https://nodejs.org/)
 
 **3D & backend**
@@ -123,6 +161,8 @@ Early learning projects (2021: layout, first React and Node) are archived and ke
 [![CSS Modules](https://img.shields.io/badge/CSS%20Modules-391468?style=flat&logo=cssmodules)](https://github.com/css-modules/css-modules)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-391468?style=flat&logo=tailwindcss)](https://tailwindcss.com/)
 [![Ant Design](https://img.shields.io/badge/Ant%20Design-391468?style=flat&logo=antdesign)](https://ant.design/)
+[![PrimeVue](https://img.shields.io/badge/PrimeVue-391468?style=flat&logo=primevue)](https://primevue.org/)
+[![PrimeNG](https://img.shields.io/badge/PrimeNG-391468?style=flat&logo=primevue)](https://primeng.org/)
 
 **Testing & tools**
 
@@ -132,6 +172,8 @@ Early learning projects (2021: layout, first React and Node) are archived and ke
 [![Vite](https://img.shields.io/badge/Vite-391468?style=flat&logo=vite)](https://vitejs.dev/)
 [![Webpack](https://img.shields.io/badge/Webpack-391468?style=flat&logo=webpack)](https://webpack.js.org/)
 [![Docker](https://img.shields.io/badge/Docker-391468?style=flat&logo=docker)](https://www.docker.com/)
+[![Nx](https://img.shields.io/badge/Nx-391468?style=flat&logo=nx)](https://nx.dev/)
+[![Turborepo](https://img.shields.io/badge/Turborepo-391468?style=flat&logo=turborepo)](https://turbo.build/)
 [![Git](https://img.shields.io/badge/Git-391468?style=flat&logo=git)](https://git-scm.com/)
 
 <br>
