@@ -137,6 +137,8 @@ Every demo below runs in the browser without installation. The showcase page is 
 | [Beautiful TodoApp](https://github.com/ramach05/Beautiful-todoApp) | [Open](https://ramach05.github.io/Beautiful-todoApp/) | already signed in as a demo user: reorder, filter, switch locale, open stats |
 | [fitness-tariffs](https://github.com/ramach05/fitness-tariffs) | [Open](https://ramach05.github.io/fitness-tariffs/) | promo countdown, plan cards, terms consent and the purchase flow |
 | [product-catalog](https://github.com/ramach05/product-catalog) | [Open](https://ramach05.github.io/product-catalog/) | sign in as `emilys` / `emilyspass`, then search, sort and add a product |
+| [IT Service Desk](https://github.com/ramach05/service-desk) | [Open](https://ramach05.github.io/service-desk/) | open the ticket queue, change a status, add a comment, check the agent dashboard |
+| [withdraw-page](https://github.com/ramach05/withdraw-page) | [Open](https://ramach05.github.io/withdraw-page/withdraw/) | submit a withdrawal, then repeat it to see the idempotency `409` and the simulated `500` |
 
 Backend-heavy projects ([service-desk](https://github.com/ramach05/service-desk), [finance-dashboard](https://github.com/ramach05/finance-dashboard)) need PostgreSQL and Redis, so they stay repo-only.
 
