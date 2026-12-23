@@ -127,6 +127,21 @@ Early learning projects (2021: layout, first React and Node) are archived and ke
 
 <br>
 
+## Live demos
+
+Every demo below runs in the browser without installation. The showcase page is **[ramach05.github.io](https://ramach05.github.io/)** (English by default, Russian switch, light and dark themes).
+
+| Project | Demo | What to try |
+| --- | --- | --- |
+| [3D WEB Racing Platform](https://github.com/ramach05/3D-WEB-Racing-Platform) | [Open](https://ramach05.github.io/3D-WEB-Racing-Platform/) | drive three tracks on Rapier physics, open the garage, check the leaderboard |
+| [Beautiful TodoApp](https://github.com/ramach05/Beautiful-todoApp) | [Open](https://ramach05.github.io/Beautiful-todoApp/) | already signed in as a demo user: reorder, filter, switch locale, open stats |
+| [fitness-tariffs](https://github.com/ramach05/fitness-tariffs) | [Open](https://ramach05.github.io/fitness-tariffs/) | promo countdown, plan cards, terms consent and the purchase flow |
+| [product-catalog](https://github.com/ramach05/product-catalog) | [Open](https://ramach05.github.io/product-catalog/) | sign in as `emilys` / `emilyspass`, then search, sort and add a product |
+
+Backend-heavy projects ([service-desk](https://github.com/ramach05/service-desk), [finance-dashboard](https://github.com/ramach05/finance-dashboard)) need PostgreSQL and Redis, so they stay repo-only.
+
+<br>
+
 ## Tech stack
 
 **Core**
