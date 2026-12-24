@@ -80,17 +80,18 @@ My first production-grade app on **Vue 3 + Nuxt 4**: a help-desk portal with a *
 
 ### [Finance Dashboard](https://github.com/ramach05/finance-dashboard)
 
-<a href="https://github.com/ramach05/finance-dashboard"><img src="./images/project-finance.jpg" alt="Finance dashboard: overview with charts in light and dark themes, and the paginated transactions table" width="100%" /></a>
+<a href="https://github.com/ramach05/finance-dashboard"><img src="./images/project-finance.jpg" alt="Finance dashboard: overview with charts and the markets page with live currency rates" width="100%" /></a>
 
-My first production-grade app on **Angular**: an **Nx** monorepo with a shell and two independently deployed micro-frontends on **Native Federation**, zoneless signals-only UI, a hand-written **D3** chart library and a **NestJS + Prisma** API.
+My first production-grade app on **Angular**: an **Nx** monorepo with a shell and two independently deployed micro-frontends on **Native Federation**, zoneless signals-only UI, six hand-written chart widgets, a live markets page with public rates and a **NestJS + Prisma** API.
 
 - Three Angular apps: standalone components, signals + SignalStore, no NgRx observables, no Zone.js
-- Runtime module federation with a strict Angular singleton and lint-enforced library boundaries
+- Runtime module federation with prefetched routes: the first click after login takes about 0.1 s on a throttled connection
+- Markets page with CBR rates, CoinGecko candles, a correlation heatmap and an offline snapshot
 - Money as integer minor units from Postgres to the table row; typed OpenAPI client generated in CI
-- 100 Vitest + 8 Playwright tests; the pipeline fails on any OpenAPI contract drift
+- 125 Vitest + 20 Playwright tests; the pipeline fails on any OpenAPI contract drift
 
 [![CI](https://img.shields.io/github/actions/workflow/status/ramach05/finance-dashboard/ci.yml?branch=main&label=CI&style=flat)](https://github.com/ramach05/finance-dashboard/actions/workflows/ci.yml)
-[![Tests](https://img.shields.io/badge/tests-100%20Vitest%20%2B%208%20Playwright-391468?style=flat)](https://github.com/ramach05/finance-dashboard#testing)
+[![Tests](https://img.shields.io/badge/tests-125%20Vitest%20%2B%2020%20Playwright-391468?style=flat)](https://github.com/ramach05/finance-dashboard#testing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-391468?style=flat)](https://github.com/ramach05/finance-dashboard/blob/main/LICENSE)
 
 <br>
