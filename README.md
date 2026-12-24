@@ -80,7 +80,7 @@ My first production-grade app on **Vue 3 + Nuxt 4**: a help-desk portal with a *
 
 ### [Finance Dashboard](https://github.com/ramach05/finance-dashboard)
 
-<a href="https://github.com/ramach05/finance-dashboard"><img src="./images/project-finance.jpg" alt="Finance dashboard: overview with charts and the markets page with live currency rates" width="100%" /></a>
+<a href="https://github.com/ramach05/finance-dashboard"><img src="./images/project-finance-2026.jpg" alt="Finance dashboard: overview with charts and the markets page with live currency rates" width="100%" /></a>
 
 My first production-grade app on **Angular**: an **Nx** monorepo with a shell and two independently deployed micro-frontends on **Native Federation**, zoneless signals-only UI, six hand-written chart widgets, a live markets page with public rates and a **NestJS + Prisma** API.
 
