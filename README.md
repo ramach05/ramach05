@@ -1,4 +1,4 @@
-<img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/header-gif.gif" alt="header gif" width="100%" />
+<img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/header.gif" alt="header gif" width="100%" />
 
 <div align="center">
 
