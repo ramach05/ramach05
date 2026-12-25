@@ -15,13 +15,11 @@
 
 ## About me
 
-Senior Fullstack Developer with 5+ years of experience building high-load B2C/B2B products in **fintech**, **e-commerce** and **enterprise**.
+Senior fullstack developer, 5+ years in product teams: fintech, e-commerce, enterprise. I build frontends that hold up in production: typed end to end, covered by tests, quick on a cheap phone. Behind them sit the APIs: NestJS and Fastify, PostgreSQL with Prisma/Drizzle, Redis queues, WebSockets, JWT auth.
 
-- Strong in **React**, **Vue 3 / Nuxt**, **Angular**, **Next.js**, **TypeScript** and frontend architecture (microfrontends with Module Federation / Native Federation, Feature-Sliced Design, Nx and Turborepo monorepos).
-- Fullstack by trade: **NestJS** and Fastify APIs, PostgreSQL with Prisma/Drizzle, Redis queues, WebSockets and JWT auth flows shipped behind CI gates.
-- Focus on **performance** (Web Vitals, Lighthouse, bundle size) and scalable solutions.
-- Experience with **CI/CD**, unit and e2e testing (Jest, Vitest, Puppeteer, Playwright), and improving development processes.
-- Mentorship, code review, and work in cross-functional teams (up to 60 people).
+Most of my week goes into architecture and performance: micro-frontends on Module Federation / Native Federation, Feature-Sliced Design, Nx and Turborepo monorepos, Web Vitals and bundle budgets. I review code, mentor juniors, and have worked in product teams up to 60 people.
+
+The showcase page runs seven of those demos in the browser, in English and Russian: [ramach05.github.io](https://ramach05.github.io/) and [/ru/](https://ramach05.github.io/ru/).
 
 <br>
 
@@ -34,7 +32,7 @@ Senior Fullstack Developer with 5+ years of experience building high-load B2C/B2
 Browser time-trial 3D racer: **React 19 + React Three Fiber + Rapier (WASM)** physics on the front, **NestJS 11 + Prisma 7** on the back. pnpm monorepo, Feature-Sliced Design, steady ~60 fps.
 
 - 3 tracks with distinct weather and procedural graphics, 5-car garage
-- Audio 100% synthesized at runtime (Web Audio API) — zero audio files
+- Audio 100% synthesized at runtime (Web Audio API), zero audio files
 - Rotating httpOnly refresh tokens with theft detection
 - 572 unit/integration tests + 5 Playwright flows, CI-gated
 
@@ -44,20 +42,21 @@ Browser time-trial 3D racer: **React 19 + React Three Fiber + Rapier (WASM)** ph
 
 <br>
 
-### [Beautiful TodoApp](https://github.com/ramach05/Beautiful-todoApp)
+### [Finance Dashboard](https://github.com/ramach05/finance-dashboard)
 
-<a href="https://github.com/ramach05/Beautiful-todoApp"><img src="./images/project-todo.jpg" alt="Beautiful TodoApp: the todo list and the statistics tab" width="100%" /></a>
+<a href="https://github.com/ramach05/finance-dashboard"><img src="./images/project-finance-2026.jpg" alt="Finance dashboard: overview with charts and the markets page with live currency rates" width="100%" /></a>
 
-Todo app built to production standards: **React 19 + Vite** SPA on Feature-Sliced Design, **Fastify 5 + oRPC + better-auth + Drizzle/PostgreSQL** on the back. pnpm + Turborepo monorepo, one zod contract for the client, the server and the generated OpenAPI.
+Angular work: an **Nx** monorepo with a shell and two independently deployed micro-frontends on **Native Federation**, a zoneless signals-only UI, six hand-written chart widgets, a live markets page and a **NestJS + Prisma** API.
 
-- End-to-end type safety from Postgres rows to button props — no codegen
-- httpOnly session auth with rate limiting and a written threat model
-- EN/RU i18n on the user profile, drag-and-drop ordering, URL filter state
-- 57 Vitest + 13 Playwright tests, coverage ratchets, nightly mutation runs, Lighthouse CI budgets
+- Three Angular apps: standalone components, signals + SignalStore, no NgRx observables, no Zone.js
+- Runtime module federation with prefetched routes: the first page after login opens in about 0.1 s
+- Markets page with CBR rates, CoinGecko candles, a correlation heatmap and an offline snapshot
+- Money as integer minor units from Postgres to the table row; typed OpenAPI client generated in CI
+- 125 Vitest + 20 Playwright tests; the pipeline fails on any OpenAPI contract drift
 
-[![CI](https://img.shields.io/github/actions/workflow/status/ramach05/Beautiful-todoApp/ci.yml?branch=main&label=CI&style=flat)](https://github.com/ramach05/Beautiful-todoApp/actions/workflows/ci.yml)
-[![Tests](https://img.shields.io/badge/tests-57%20Vitest%20%2B%2013%20Playwright-391468?style=flat)](https://github.com/ramach05/Beautiful-todoApp#testing)
-[![License: MIT](https://img.shields.io/badge/License-MIT-391468?style=flat)](https://github.com/ramach05/Beautiful-todoApp/blob/main/LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/ramach05/finance-dashboard/ci.yml?branch=main&label=CI&style=flat)](https://github.com/ramach05/finance-dashboard/actions/workflows/ci.yml)
+[![Tests](https://img.shields.io/badge/tests-125%20Vitest%20%2B%2020%20Playwright-391468?style=flat)](https://github.com/ramach05/finance-dashboard#testing)
+[![License: MIT](https://img.shields.io/badge/License-MIT-391468?style=flat)](https://github.com/ramach05/finance-dashboard/blob/main/LICENSE)
 
 <br>
 
@@ -65,7 +64,7 @@ Todo app built to production standards: **React 19 + Vite** SPA on Feature-Slice
 
 <a href="https://github.com/ramach05/service-desk"><img src="./images/project-service-desk.jpg" alt="Service desk: ticket queue with filters, and the agent dashboard with SLA metrics" width="100%" /></a>
 
-My first production-grade app on **Vue 3 + Nuxt 4**: a help-desk portal with a **NestJS 12 API** over **PostgreSQL + Prisma**. pnpm + Turborepo monorepo, Pinia session store, TanStack Vue Query, typed client generated from the OpenAPI spec.
+Help-desk portal on **Vue 3 + Nuxt 4** with a **NestJS 12 API** over **PostgreSQL + Prisma**: role-based access carried from the API guards into the UI, a computed SLA engine and realtime ticket lists. pnpm + Turborepo monorepo, Pinia session store, TanStack Vue Query, typed client generated from the OpenAPI spec.
 
 - Role-based access (requester / agent / admin) mirrored from the API guards to the UI
 - Computed SLA engine with BullMQ breach scans and socket.io realtime ticket lists
@@ -78,21 +77,20 @@ My first production-grade app on **Vue 3 + Nuxt 4**: a help-desk portal with a *
 
 <br>
 
-### [Finance Dashboard](https://github.com/ramach05/finance-dashboard)
+### [Beautiful TodoApp](https://github.com/ramach05/Beautiful-todoApp)
 
-<a href="https://github.com/ramach05/finance-dashboard"><img src="./images/project-finance-2026.jpg" alt="Finance dashboard: overview with charts and the markets page with live currency rates" width="100%" /></a>
+<a href="https://github.com/ramach05/Beautiful-todoApp"><img src="./images/project-todo.jpg" alt="Beautiful TodoApp: the todo list and the statistics tab" width="100%" /></a>
 
-My first production-grade app on **Angular**: an **Nx** monorepo with a shell and two independently deployed micro-frontends on **Native Federation**, zoneless signals-only UI, six hand-written chart widgets, a live markets page with public rates and a **NestJS + Prisma** API.
+**React 19 + Vite** SPA on Feature-Sliced Design, **Fastify 5 + oRPC + better-auth + Drizzle/PostgreSQL** on the back. pnpm + Turborepo monorepo, one zod contract for the client, the server and the generated OpenAPI.
 
-- Three Angular apps: standalone components, signals + SignalStore, no NgRx observables, no Zone.js
-- Runtime module federation with prefetched routes: the first click after login takes about 0.1 s on a throttled connection
-- Markets page with CBR rates, CoinGecko candles, a correlation heatmap and an offline snapshot
-- Money as integer minor units from Postgres to the table row; typed OpenAPI client generated in CI
-- 125 Vitest + 20 Playwright tests; the pipeline fails on any OpenAPI contract drift
+- End-to-end type safety from Postgres rows to button props, no codegen
+- httpOnly session auth with rate limiting and a written threat model
+- EN/RU i18n on the user profile, drag-and-drop ordering, URL filter state
+- 57 Vitest + 13 Playwright tests, coverage ratchets, nightly mutation runs, Lighthouse CI budgets
 
-[![CI](https://img.shields.io/github/actions/workflow/status/ramach05/finance-dashboard/ci.yml?branch=main&label=CI&style=flat)](https://github.com/ramach05/finance-dashboard/actions/workflows/ci.yml)
-[![Tests](https://img.shields.io/badge/tests-125%20Vitest%20%2B%2020%20Playwright-391468?style=flat)](https://github.com/ramach05/finance-dashboard#testing)
-[![License: MIT](https://img.shields.io/badge/License-MIT-391468?style=flat)](https://github.com/ramach05/finance-dashboard/blob/main/LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/ramach05/Beautiful-todoApp/ci.yml?branch=main&label=CI&style=flat)](https://github.com/ramach05/Beautiful-todoApp/actions/workflows/ci.yml)
+[![Tests](https://img.shields.io/badge/tests-57%20Vitest%20%2B%2013%20Playwright-391468?style=flat)](https://github.com/ramach05/Beautiful-todoApp#testing)
+[![License: MIT](https://img.shields.io/badge/License-MIT-391468?style=flat)](https://github.com/ramach05/Beautiful-todoApp/blob/main/LICENSE)
 
 <br>
 
@@ -106,19 +104,19 @@ Money-withdrawal form on Next.js 16 + Zustand: idempotent submit, retry policy, 
 
 <br>
 
-### [fitness-tariffs](https://github.com/ramach05/fitness-tariffs)
-
-<a href="https://github.com/ramach05/fitness-tariffs"><img src="./images/project-fitness.jpg" alt="Gym pricing landing: plan cards with discounts and the promo timer running, running out and expired" width="100%" /></a>
-
-Gym membership landing on Next.js 15 + Tailwind: live promo countdown, pricing plans from a runtime API.
-
-<br>
-
 ### [product-catalog](https://github.com/ramach05/product-catalog)
 
 <a href="https://github.com/ramach05/product-catalog"><img src="./images/project-catalog.jpg" alt="Product catalog: sortable table with search and pagination, and the add-product modal" width="100%" /></a>
 
 Authenticated products table on React 18 + Vite + Zustand: server-side search, sort and pagination, CSS Modules.
+
+<br>
+
+### [fitness-tariffs](https://github.com/ramach05/fitness-tariffs)
+
+<a href="https://github.com/ramach05/fitness-tariffs"><img src="./images/project-fitness.jpg" alt="Gym pricing landing: plan cards with discounts and the promo timer running, running out and expired" width="100%" /></a>
+
+Gym membership landing on Next.js 15 + Tailwind: live promo countdown, pricing plans from a runtime API.
 
 <br>
 
@@ -130,19 +128,17 @@ Early learning projects (2021: layout, first React and Node) are archived and ke
 
 ## Live demos
 
-Every demo below runs in the browser without installation. The showcase page is **[ramach05.github.io](https://ramach05.github.io/)** (English by default, Russian switch, light and dark themes).
+Every demo below runs in the browser without installation. Each one is a static build that mocks its API in the browser, so data resets on reload.
 
-| Project | Demo | What to try |
-| --- | --- | --- |
-| [3D WEB Racing Platform](https://github.com/ramach05/3D-WEB-Racing-Platform) | [Open](https://ramach05.github.io/3D-WEB-Racing-Platform/) | drive three tracks on Rapier physics, open the garage, check the leaderboard |
-| [Beautiful TodoApp](https://github.com/ramach05/Beautiful-todoApp) | [Open](https://ramach05.github.io/Beautiful-todoApp/) | already signed in as a demo user: reorder, filter, switch locale, open stats |
-| [fitness-tariffs](https://github.com/ramach05/fitness-tariffs) | [Open](https://ramach05.github.io/fitness-tariffs/) | promo countdown, plan cards, terms consent and the purchase flow |
-| [product-catalog](https://github.com/ramach05/product-catalog) | [Open](https://ramach05.github.io/product-catalog/) | sign in as `emilys` / `emilyspass`, then search, sort and add a product |
-| [IT Service Desk](https://github.com/ramach05/service-desk) | [Open](https://ramach05.github.io/service-desk/) | open the ticket queue, change a status, add a comment, check the agent dashboard |
-| [withdraw-page](https://github.com/ramach05/withdraw-page) | [Open](https://ramach05.github.io/withdraw-page/withdraw/) | submit a withdrawal, then repeat it to see the idempotency `409` and the simulated `500` |
-| [Finance Dashboard](https://github.com/ramach05/finance-dashboard) | [Open](https://ramach05.github.io/finance-dashboard/) | sign in with any email and `DemoPass123!`, then open analytics and the operations table across both micro-frontends |
-
-Backend-heavy projects ([service-desk](https://github.com/ramach05/service-desk), [finance-dashboard](https://github.com/ramach05/finance-dashboard)) need PostgreSQL and Redis, so they stay repo-only.
+| Project | Demo | Sign in | What to try |
+| --- | --- | --- | --- |
+| [3D WEB Racing Platform](https://github.com/ramach05/3D-WEB-Racing-Platform) | [Open](https://ramach05.github.io/3D-WEB-Racing-Platform/) | `demo` / `demo1234` | drive three tracks on Rapier physics, open the garage, check the leaderboard |
+| [Finance Dashboard](https://github.com/ramach05/finance-dashboard) | [Open](https://ramach05.github.io/finance-dashboard/) | any email + `DemoPass123!` | open analytics and the operations table across both micro-frontends, then the markets page |
+| [IT Service Desk](https://github.com/ramach05/service-desk) | [Open](https://ramach05.github.io/service-desk/) | `agent@demo.test` | open the ticket queue, change a status, add a comment, check the agent dashboard |
+| [Beautiful TodoApp](https://github.com/ramach05/Beautiful-todoApp) | [Open](https://ramach05.github.io/Beautiful-todoApp/) | signed in already | reorder, filter, switch locale, open stats |
+| [withdraw-page](https://github.com/ramach05/withdraw-page) | [Open](https://ramach05.github.io/withdraw-page/withdraw/) | no login | submit a withdrawal, then repeat it to see the idempotency `409` and the simulated `500` |
+| [product-catalog](https://github.com/ramach05/product-catalog) | [Open](https://ramach05.github.io/product-catalog/) | `emilys` / `emilyspass` | search, sort, page through and add a product |
+| [fitness-tariffs](https://github.com/ramach05/fitness-tariffs) | [Open](https://ramach05.github.io/fitness-tariffs/) | no login | promo countdown, plan cards, terms consent and the purchase flow |
 
 <br>
 
