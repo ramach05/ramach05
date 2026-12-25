@@ -106,7 +106,7 @@ Money-withdrawal form on Next.js 16 + Zustand: idempotent submit, retry policy, 
 
 ### [product-catalog](https://github.com/ramach05/product-catalog)
 
-<a href="https://github.com/ramach05/product-catalog"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-catalog.jpg" alt="Product catalog: sortable table with search and pagination, and the add-product modal" width="100%" /></a>
+<a href="https://github.com/ramach05/product-catalog"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-catalog-2026.jpg" alt="Product catalog: sortable table with search and pagination, and the add-product modal" width="100%" /></a>
 
 Authenticated products table on React 18 + Vite + Zustand: server-side search, sort and pagination, CSS Modules.
 
