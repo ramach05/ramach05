@@ -19,7 +19,7 @@ Senior fullstack developer, 5+ years in product teams: fintech, e-commerce, ente
 
 Most of my week goes into architecture and performance: micro-frontends on Module Federation / Native Federation, Feature-Sliced Design, Nx and Turborepo monorepos, Web Vitals and bundle budgets. I review code, mentor juniors, and have worked in product teams up to 60 people.
 
-The showcase page runs seven of those demos in the browser, in English and Russian: [ramach05.github.io](https://ramach05.github.io/) and [/ru/](https://ramach05.github.io/ru/).
+The showcase page runs eight of those demos in the browser, in English and Russian: [ramach05.github.io](https://ramach05.github.io/) and [/ru/](https://ramach05.github.io/ru/).
 
 <br>
 
@@ -96,6 +96,19 @@ Help-desk portal on **Vue 3 + Nuxt 4** with a **NestJS 12 API** over **PostgreSQ
 
 ## More projects
 
+### [Buyer Cabinet](https://github.com/ramach05/buyer-cabinet)
+
+<a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-buyer.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-buyer.jpg" alt="Buyer cabinet with the offer ready and the clarification branch: processing stages, per-line supplier matches and the invoice total" width="320" /></a>
+
+B2B buyer portal on **Vue 3 + strict TypeScript**: processing stages decoupled from payment, per-line supplier matches, a preliminary total and an invoice PDF. Eight demo states switch by link.
+
+- Five processing stages plus two branches, payment on its own axis: the buyer never confuses "where is the order" with "is the invoice paid"
+- A line still being sourced shows a dash and a "not in the invoice" note instead of a free price
+- Money as integer minor units, a zod schema over the demo JSON, Docker build alongside the static one
+- 44 Vitest + 19 Playwright tests, CI-gated
+
+<br>
+
 ### [withdraw-page](https://github.com/ramach05/withdraw-page)
 
 <a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-withdraw.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-withdraw.jpg" alt="Withdrawal form: empty fields with validation errors, and a filled form with a simulated server error" width="320" /></a>
@@ -135,6 +148,7 @@ Every demo below runs in the browser without installation. Each one is a static 
 | [3D WEB Racing Platform](https://github.com/ramach05/3D-WEB-Racing-Platform) | [Open](https://ramach05.github.io/3D-WEB-Racing-Platform/) | `demo` / `demo1234` | drive three tracks on Rapier physics, open the garage, check the leaderboard |
 | [Finance Dashboard](https://github.com/ramach05/finance-dashboard) | [Open](https://ramach05.github.io/finance-dashboard/) | any email + `DemoPass123!` | open analytics and the operations table across both micro-frontends, then the markets page |
 | [IT Service Desk](https://github.com/ramach05/service-desk) | [Open](https://ramach05.github.io/service-desk/) | `agent@demo.test` | open the ticket queue, change a status, add a comment, check the agent dashboard |
+| [Buyer Cabinet](https://github.com/ramach05/buyer-cabinet) | [Open](https://ramach05.github.io/buyer-cabinet/) | no login | switch the demo state in the header, drop a line in the clarification branch, download the invoice PDF |
 | [Beautiful TodoApp](https://github.com/ramach05/Beautiful-todoApp) | [Open](https://ramach05.github.io/Beautiful-todoApp/) | signed in already | reorder, filter, switch locale, open stats |
 | [withdraw-page](https://github.com/ramach05/withdraw-page) | [Open](https://ramach05.github.io/withdraw-page/withdraw/) | no login | submit a withdrawal, then repeat it to see the idempotency `409` and the simulated `500` |
 | [product-catalog](https://github.com/ramach05/product-catalog) | [Open](https://ramach05.github.io/product-catalog/) | `emilys` / `emilyspass` | search, sort, page through and add a product |
