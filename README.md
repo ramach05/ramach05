@@ -29,6 +29,8 @@ The showcase page runs eight of those demos in the browser, in English and Russi
 
 <a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-racing.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-racing.jpg" alt="3D racing in the browser: a time trial on Coastal Oval, a rainy lap and the track leaderboard" width="320" /></a>
 
+**[Open the demo](https://ramach05.github.io/3D-WEB-Racing-Platform/)** · sign in `demo` / `demo1234`
+
 Browser time-trial 3D racer: **React 19 + React Three Fiber + Rapier (WASM)** physics on the front, **NestJS 11 + Prisma 7** on the back. pnpm monorepo, Feature-Sliced Design, steady ~60 fps.
 
 - 3 tracks with distinct weather and procedural graphics, 5-car garage
@@ -45,6 +47,8 @@ Browser time-trial 3D racer: **React 19 + React Three Fiber + Rapier (WASM)** ph
 ### [Finance Dashboard](https://github.com/ramach05/finance-dashboard)
 
 <a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-finance-2026.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-finance-2026.jpg" alt="Finance dashboard: overview with charts and the markets page with live currency rates" width="320" /></a>
+
+**[Open the demo](https://ramach05.github.io/finance-dashboard/)** · any email + `DemoPass123!`
 
 Angular work: an **Nx** monorepo with a shell and two independently deployed micro-frontends on **Native Federation**, a zoneless signals-only UI, six hand-written chart widgets, a live markets page and a **NestJS + Prisma** API.
 
@@ -64,6 +68,8 @@ Angular work: an **Nx** monorepo with a shell and two independently deployed mic
 
 <a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-service-desk.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-service-desk.jpg" alt="Service desk: ticket queue with filters, and the agent dashboard with SLA metrics" width="320" /></a>
 
+**[Open the demo](https://ramach05.github.io/service-desk/)** · sign in `agent@demo.test`
+
 Help-desk portal on **Vue 3 + Nuxt 4** with a **NestJS 12 API** over **PostgreSQL + Prisma**: role-based access carried from the API guards into the UI, a computed SLA engine and realtime ticket lists. pnpm + Turborepo monorepo, Pinia session store, TanStack Vue Query, typed client generated from the OpenAPI spec.
 
 - Role-based access (requester / agent / admin) mirrored from the API guards to the UI
@@ -80,6 +86,8 @@ Help-desk portal on **Vue 3 + Nuxt 4** with a **NestJS 12 API** over **PostgreSQ
 ### [Beautiful TodoApp](https://github.com/ramach05/Beautiful-todoApp)
 
 <a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-todo.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-todo.jpg" alt="Beautiful TodoApp: the todo list and the statistics tab" width="320" /></a>
+
+**[Open the demo](https://ramach05.github.io/Beautiful-todoApp/)** · already signed in
 
 **React 19 + Vite** SPA on Feature-Sliced Design, **Fastify 5 + oRPC + better-auth + Drizzle/PostgreSQL** on the back. pnpm + Turborepo monorepo, one zod contract for the client, the server and the generated OpenAPI.
 
@@ -100,6 +108,8 @@ Help-desk portal on **Vue 3 + Nuxt 4** with a **NestJS 12 API** over **PostgreSQ
 
 <a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-buyer.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-buyer.jpg" alt="Buyer cabinet with the offer ready and the clarification branch: processing stages, per-line supplier matches and the invoice total" width="320" /></a>
 
+**[Open the demo](https://ramach05.github.io/buyer-cabinet/)** · no sign-in, switch the state in the header
+
 B2B buyer portal on **Vue 3 + strict TypeScript**: processing stages decoupled from payment, per-line supplier matches, a preliminary total and an invoice PDF. Eight demo states switch by link.
 
 - Five processing stages plus two branches, payment on its own axis: the buyer never confuses "where is the order" with "is the invoice paid"
@@ -113,6 +123,8 @@ B2B buyer portal on **Vue 3 + strict TypeScript**: processing stages decoupled f
 
 <a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-withdraw.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-withdraw.jpg" alt="Withdrawal form: empty fields with validation errors, and a filled form with a simulated server error" width="320" /></a>
 
+**[Open the demo](https://ramach05.github.io/withdraw-page/withdraw/)** · no sign-in
+
 Money-withdrawal form on Next.js 16 + Zustand: idempotent submit, retry policy, request cancellation; 13 Vitest + 1 Playwright test, CI-gated.
 
 <br>
@@ -120,6 +132,8 @@ Money-withdrawal form on Next.js 16 + Zustand: idempotent submit, retry policy, 
 ### [product-catalog](https://github.com/ramach05/product-catalog)
 
 <a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-catalog-2026.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-catalog-2026.jpg" alt="Product catalog: sortable table with search and pagination, and the add-product modal" width="320" /></a>
+
+**[Open the demo](https://ramach05.github.io/product-catalog/)** · sign in `emilys` / `emilyspass`
 
 Authenticated products table on React 18 + Vite + Zustand: server-side search, sort and pagination, CSS Modules.
 
@@ -129,30 +143,9 @@ Authenticated products table on React 18 + Vite + Zustand: server-side search, s
 
 <a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-fitness.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-fitness.jpg" alt="Gym pricing landing: plan cards with discounts and the promo timer running, running out and expired" width="320" /></a>
 
+**[Open the demo](https://ramach05.github.io/fitness-tariffs/)** · no sign-in
+
 Gym membership landing on Next.js 15 + Tailwind: live promo countdown, pricing plans from a runtime API.
-
-<br>
-
-- **[movies-explorer](https://github.com/ramach05/movies-explorer-frontend)** + [backend](https://github.com/ramach05/movies-explorer-api) — movie search app with a personal collection: React frontend, Express/MongoDB API with JWT auth.
-
-Early learning projects (2021: layout, first React and Node) are archived and kept for reference.
-
-<br>
-
-## Live demos
-
-Every demo below runs in the browser without installation. Each one is a static build that mocks its API in the browser, so data resets on reload.
-
-| Project | Demo | Sign in | What to try |
-| --- | --- | --- | --- |
-| [3D WEB Racing Platform](https://github.com/ramach05/3D-WEB-Racing-Platform) | [Open](https://ramach05.github.io/3D-WEB-Racing-Platform/) | `demo` / `demo1234` | drive three tracks on Rapier physics, open the garage, check the leaderboard |
-| [Finance Dashboard](https://github.com/ramach05/finance-dashboard) | [Open](https://ramach05.github.io/finance-dashboard/) | any email + `DemoPass123!` | open analytics and the operations table across both micro-frontends, then the markets page |
-| [IT Service Desk](https://github.com/ramach05/service-desk) | [Open](https://ramach05.github.io/service-desk/) | `agent@demo.test` | open the ticket queue, change a status, add a comment, check the agent dashboard |
-| [Buyer Cabinet](https://github.com/ramach05/buyer-cabinet) | [Open](https://ramach05.github.io/buyer-cabinet/) | no login | switch the demo state in the header, drop a line in the clarification branch, download the invoice PDF |
-| [Beautiful TodoApp](https://github.com/ramach05/Beautiful-todoApp) | [Open](https://ramach05.github.io/Beautiful-todoApp/) | signed in already | reorder, filter, switch locale, open stats |
-| [withdraw-page](https://github.com/ramach05/withdraw-page) | [Open](https://ramach05.github.io/withdraw-page/withdraw/) | no login | submit a withdrawal, then repeat it to see the idempotency `409` and the simulated `500` |
-| [product-catalog](https://github.com/ramach05/product-catalog) | [Open](https://ramach05.github.io/product-catalog/) | `emilys` / `emilyspass` | search, sort, page through and add a product |
-| [fitness-tariffs](https://github.com/ramach05/fitness-tariffs) | [Open](https://ramach05.github.io/fitness-tariffs/) | no login | promo countdown, plan cards, terms consent and the purchase flow |
 
 <br>
 
