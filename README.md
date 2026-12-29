@@ -98,7 +98,7 @@ Help-desk portal on **Vue 3 + Nuxt 4** with a **NestJS 12 API** over **PostgreSQ
 
 ### [Buyer Cabinet](https://github.com/ramach05/buyer-cabinet)
 
-<a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-buyer.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-buyer.jpg" alt="Buyer cabinet with the offer ready and the clarification branch: processing stages, per-line supplier matches and the invoice total" width="320" /></a>
+<a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-buyer.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-buyer.jpg" alt="Buyer cabinet with the offer ready and the clarification branch: processing stages, per-line supplier matches and the invoice total" width="320" /></a>
 
 B2B buyer portal on **Vue 3 + strict TypeScript**: processing stages decoupled from payment, per-line supplier matches, a preliminary total and an invoice PDF. Eight demo states switch by link.
 
@@ -111,7 +111,7 @@ B2B buyer portal on **Vue 3 + strict TypeScript**: processing stages decoupled f
 
 ### [withdraw-page](https://github.com/ramach05/withdraw-page)
 
-<a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-withdraw.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-withdraw.jpg" alt="Withdrawal form: empty fields with validation errors, and a filled form with a simulated server error" width="320" /></a>
+<a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-withdraw.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-withdraw.jpg" alt="Withdrawal form: empty fields with validation errors, and a filled form with a simulated server error" width="320" /></a>
 
 Money-withdrawal form on Next.js 16 + Zustand: idempotent submit, retry policy, request cancellation; 13 Vitest + 1 Playwright test, CI-gated.
 
@@ -119,7 +119,7 @@ Money-withdrawal form on Next.js 16 + Zustand: idempotent submit, retry policy, 
 
 ### [product-catalog](https://github.com/ramach05/product-catalog)
 
-<a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-catalog-2026.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-catalog-2026.jpg" alt="Product catalog: sortable table with search and pagination, and the add-product modal" width="320" /></a>
+<a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-catalog-2026.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-catalog-2026.jpg" alt="Product catalog: sortable table with search and pagination, and the add-product modal" width="320" /></a>
 
 Authenticated products table on React 18 + Vite + Zustand: server-side search, sort and pagination, CSS Modules.
 
@@ -127,7 +127,7 @@ Authenticated products table on React 18 + Vite + Zustand: server-side search, s
 
 ### [fitness-tariffs](https://github.com/ramach05/fitness-tariffs)
 
-<a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-fitness.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/project-fitness.jpg" alt="Gym pricing landing: plan cards with discounts and the promo timer running, running out and expired" width="320" /></a>
+<a href="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-fitness.jpg"><img src="https://cdn.jsdelivr.net/gh/ramach05/ramach05@main/images/v2/project-fitness.jpg" alt="Gym pricing landing: plan cards with discounts and the promo timer running, running out and expired" width="320" /></a>
 
 Gym membership landing on Next.js 15 + Tailwind: live promo countdown, pricing plans from a runtime API.
 
